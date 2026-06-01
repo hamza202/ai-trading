@@ -1,0 +1,21 @@
+# Symbol for the isolated CSV-history dataset. Distinct NAME so its parquet lives under
+# storage_hist/XAUUSD_HIST/ and can never collide with the live XAUUSD.s store.
+# Economics mirror gold (point 0.01, 100 oz/lot) since this is the same instrument.
+
+default_symbol: gold
+
+symbols:
+  gold:
+    name: "XAUUSD_HIST"
+    discovery_patterns: ["XAUUSD*", "GOLD*", "XAU*USD*"]
+    point: 0.01
+    digits: 2
+    contract_size: 100.0
+    tick_value: 1.0
+    volume_min: 0.01
+    volume_step: 0.01
+    costs:
+      commission_per_lot: 0.0
+      slippage_points: 5
+      slippage_atr_frac: 0.0
+      news_spread_mult: 1.0

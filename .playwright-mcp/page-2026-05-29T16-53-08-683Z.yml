@@ -1,0 +1,70 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: ذكاء تداول الذهبتقييم جودة الصفقة المعاير للذهب (XAUUSD) — وليس توقّع السعر
+    - navigation [ref=e6]:
+      - link "الرسم البياني" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "الأداء" [ref=e8] [cursor=pointer]:
+        - /url: /performance
+      - generic [ref=e9]:
+        - button "English" [ref=e10] [cursor=pointer]
+        - button "العربية" [ref=e11] [cursor=pointer]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - heading "XAUUSD 1h كل الإعدادات المأخوذة فقط" [level=2] [ref=e14]:
+        - text: XAUUSD
+        - combobox [ref=e15]:
+          - option "1m"
+          - option "5m"
+          - option "15m"
+          - option "1h" [selected]
+          - option "4h"
+        - generic [ref=e16]:
+          - button "كل الإعدادات" [ref=e17] [cursor=pointer]
+          - button "المأخوذة فقط" [ref=e18] [cursor=pointer]
+      - table [ref=e21]:
+        - row "Charting by TradingView" [ref=e22]:
+          - cell
+          - cell "Charting by TradingView" [ref=e23]:
+            - link "Charting by TradingView" [ref=e27] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=localhost/
+              - img [ref=e28]
+          - cell [ref=e32]
+        - row [ref=e36]:
+          - cell
+          - cell [ref=e37]
+          - cell [ref=e41]
+    - generic [ref=e44]:
+      - heading "أحدث إشارة" [level=2] [ref=e45]
+      - generic [ref=e46]:
+        - generic [ref=e47]: لا صفقة
+        - generic [ref=e48]: 33%
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]: الإطار الزمني
+          - generic [ref=e54]: 1h
+        - generic [ref=e55]:
+          - generic [ref=e56]: حالة السوق
+          - generic [ref=e57]: اتجاه واضح
+        - generic [ref=e58]:
+          - generic [ref=e59]: الحالة
+          - generic [ref=e60]: لا صفقة
+        - generic [ref=e61]:
+          - generic [ref=e62]: صالحة حتى
+          - generic [ref=e63]: 2026-05-29 18:00Z
+        - generic [ref=e64]:
+          - generic [ref=e65]: صدرت في
+          - generic [ref=e66]: 2026-05-29 15:00Z
+      - generic [ref=e67]:
+        - generic [ref=e68]: الأسباب
+        - generic [ref=e69]:
+          - generic [ref=e70]: اكتساح السيولة
+          - generic [ref=e71]: كسر هيكلي صاعد
+          - generic [ref=e72]: متوافق مع اتجاه الإطار الأكبر
+          - generic [ref=e73]: جلسة لندن
+          - generic [ref=e74]: جلسة نيويورك
+          - generic [ref=e75]: تداخل لندن/نيويورك
+          - generic [ref=e76]: الثقة أقل من الحد
+      - generic [ref=e77]:
+        - generic [ref=e78]: بصمة عدم إعادة الرسم
+        - generic [ref=e79]: dc8ffdb480877c6fdf875dac49bb782a

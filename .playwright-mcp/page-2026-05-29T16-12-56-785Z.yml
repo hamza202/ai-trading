@@ -1,0 +1,54 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: XAU Trade IntelligenceCalibrated trade-quality for GOLD (XAUUSD) — not price prediction
+    - navigation [ref=e6]:
+      - link "Chart" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "Performance" [ref=e8] [cursor=pointer]:
+        - /url: /performance
+      - generic [ref=e9]:
+        - button "English" [ref=e10] [cursor=pointer]
+        - button "العربية" [ref=e11] [cursor=pointer]
+  - generic [ref=e12]:
+    - heading "XAUUSD 1h" [level=2] [ref=e14]:
+      - text: XAUUSD
+      - combobox [ref=e15]:
+        - option "1m"
+        - option "5m"
+        - option "15m"
+        - option "1h" [selected]
+        - option "4h"
+    - generic [ref=e17]:
+      - heading "Latest Signal" [level=2] [ref=e18]
+      - generic [ref=e19]:
+        - generic [ref=e20]: No trade
+        - generic [ref=e21]: 33%
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]: Timeframe
+          - generic [ref=e27]: 1h
+        - generic [ref=e28]:
+          - generic [ref=e29]: Regime
+          - generic [ref=e30]: Trending
+        - generic [ref=e31]:
+          - generic [ref=e32]: Status
+          - generic [ref=e33]: No trade
+        - generic [ref=e34]:
+          - generic [ref=e35]: Valid until
+          - generic [ref=e36]: 2026-05-29 18:00Z
+        - generic [ref=e37]:
+          - generic [ref=e38]: Generated at
+          - generic [ref=e39]: 2026-05-29 15:00Z
+      - generic [ref=e40]:
+        - generic [ref=e41]: Reasons
+        - generic [ref=e42]:
+          - generic [ref=e43]: Liquidity sweep
+          - generic [ref=e44]: Break of structure (up)
+          - generic [ref=e45]: HTF trend aligned
+          - generic [ref=e46]: London session
+          - generic [ref=e47]: New York session
+          - generic [ref=e48]: London/NY overlap
+          - generic [ref=e49]: Confidence below threshold
+      - generic [ref=e50]:
+        - generic [ref=e51]: No-repaint hash
+        - generic [ref=e52]: dc8ffdb480877c6fdf875dac49bb782a

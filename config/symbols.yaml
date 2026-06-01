@@ -1,0 +1,24 @@
+# Symbol registry. The broker's gold symbol is NEVER hardcoded in code — it lives here.
+# Probed live on JustMarkets-Live3 (2026-05-29): the gold-vs-USD symbol is "XAUUSD.s".
+# If `name` is null, the bridge auto-discovers using `discovery_patterns`.
+
+default_symbol: gold
+
+symbols:
+  gold:
+    name: "XAUUSD.s"            # broker-specific; override per broker
+    # Auto-discovery fallback if `name` is missing/unavailable at the broker.
+    discovery_patterns: ["XAUUSD*", "GOLD*", "XAU*USD*"]
+    # Contract economics (probed). Used for PnL and lot sizing.
+    point: 0.01                 # price increment
+    digits: 2
+    contract_size: 100.0        # ounces per 1.0 lot
+    tick_value: 1.0             # cash value of one `point` move per 1.0 lot, in account ccy
+    volume_min: 0.01
+    volume_step: 0.01
+    # Per-symbol cost overrides (fall back to config.yaml costs if omitted).
+    costs:
+      commission_per_lot: 0.0   # JustMarkets gold: confirm from account schedule; 0 until verified
+      slippage_points: 5        # conservative default slippage in points
+      slippage_atr_frac: 0.0    # optional ATR-fraction slippage component
+      news_spread_mult: 1.0     # multiplier applied to recorded spread in news/rollover windows

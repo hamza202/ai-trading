@@ -1,0 +1,31 @@
+=== 15m research bars: 344,444  2004-01-01 00:00:00+00:00 -> 2024-11-14 23:45:00+00:00 ===
+
+DATA QUALITY by era (flat=high==low, zvol=tick_volume==0, atr=median ATR):
+  2004-2011: n= 125075  flat=0.000%  zvol=0.000%  median_atr=1.303  median_close=714.1
+  2011-2018: n= 101760  flat=0.252%  zvol=0.000%  median_atr=1.484  median_close=1302.7
+  2018-2026: n= 117609  flat=0.006%  zvol=0.000%  median_atr=1.821  median_close=1798.5
+
+PURGED-CV AUC (confluence/15m/structure-RR2):
+  FULL 2004-2024: purged_cv_AUC=0.707  n_events=28724  win_base=0.126  test_cal_ece=0.018824016998882073
+      edge: take_all_net=-24.414245230504292  model_gated_net=0.0  verdict=NO EDGE FOUND (gating does not beat baseline net of costs OOS)
+  RECENT 2018-2024: purged_cv_AUC=0.684  n_events=10065  win_base=0.121  test_cal_ece=0.02974515715731597
+      edge: take_all_net=-38.008681203793024  model_gated_net=0.0  verdict=NO EDGE FOUND (gating does not beat baseline net of costs OOS)
+  RECENT 2021-2024: purged_cv_AUC=0.722  n_events=5834  win_base=0.126  test_cal_ece=0.09812813486872052
+      edge: take_all_net=-28.840870786516597  model_gated_net=-80.70481481481322  verdict=NO EDGE FOUND (gating does not beat baseline net of costs OOS)
+
+TOP-12 FEATURE IMPORTANCES (gain, full-history meta-label):
+  fd_logclose                  155
+  regime_atr_pct               130
+  ctx_range_pos                129
+  mom_rsi                      128
+  ctx_dist_round_atr           127
+  regime_trend                 123
+  liq_dist_prior_day_high      122
+  liq_dist_prior_day_low       109
+  ctx_htf_rsi                  97
+  regime_atr_z                 93
+  struct_dist_swing_high       92
+  vol_tick_z                   92
+
+WALK-FORWARD (confluence/15m): pooled_net=-15.3  folds_positive=0.50  n_folds=4  n_gated=4445
+  per-fold (fold, gated_net_mean, n_oos): [(2, -70.2, 4787), (3, 4.1, 4787), (4, -53.7, 4787), (5, 10.2, 4787)]

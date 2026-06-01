@@ -1,0 +1,202 @@
+{
+  "app": {
+    "title": "XAU Trade Intelligence",
+    "subtitle": "Calibrated trade-quality for GOLD (XAUUSD) — not price prediction"
+  },
+  "nav": {
+    "chart": "Chart",
+    "performance": "Performance",
+    "replay": "Replay & Backtest",
+    "language": "Language"
+  },
+  "signal": {
+    "title": "Latest Signal",
+    "direction": "Direction",
+    "confidence": "Confidence",
+    "entry_zone": "Entry zone",
+    "entry_safe": "Safe entry (limit)",
+    "entry_aggressive": "Aggressive entry",
+    "stop_loss": "Stop loss",
+    "take_profit_1": "Take profit 1",
+    "take_profit_2": "Take profit 2",
+    "take_profit_3": "Take profit 3",
+    "risk_reward": "Risk : Reward",
+    "rr_best_case": "Best-case R:R (safe entry)",
+    "strategy": "Strategy",
+    "market_safety": "Market safety",
+    "factors_title": "Factor alignment",
+    "regime": "Regime",
+    "reasons": "Reasons",
+    "valid_until": "Valid until",
+    "generated_at": "Generated at",
+    "status": "Status",
+    "no_repaint": "No-repaint hash",
+    "timeframe": "Timeframe",
+    "loading": "Loading…",
+    "no_signal": "No signal available",
+    "calibrated_note": "Calibrated probability — no proven out-of-sample edge yet",
+    "session": "Session",
+    "breakeven_win_rate": "Breakeven win rate",
+    "expected_r": "Expected R (model-implied)",
+    "honest_note": "Expected R uses the displayed confidence and is not a proven edge — judge it against the breakeven win rate above."
+  },
+  "factor": {
+    "trend": "Trend",
+    "momentum": "Momentum",
+    "price_action": "Price action",
+    "smc": "Smart-money structure",
+    "liquidity": "Liquidity",
+    "mtf": "Higher timeframe"
+  },
+  "safety": {
+    "safe": "Safe",
+    "caution": "Caution",
+    "danger": "Stand down"
+  },
+  "strategy": {
+    "breakout": "Breakout",
+    "trend": "Trend-follow",
+    "sweep": "Liquidity sweep",
+    "bos": "Break of structure",
+    "stand_down": "Stand down",
+    "auto": "Auto (by regime)",
+    "synth": "Synthesized",
+    "confluence": "Confluence",
+    "confluence_ha": "Confluence + Heikin-Ashi"
+  },
+  "chart": {
+    "japanese": "Japanese",
+    "heikin": "Heikin Ashi"
+  },
+  "trades": {
+    "all": "All setups",
+    "taken": "Taken only",
+    "none": "No trades in this range",
+    "table_title": "Last trades",
+    "col_time": "Entry time",
+    "col_entry": "Entry zone",
+    "col_result": "Result",
+    "result": {
+      "win": "Win",
+      "loss": "Loss",
+      "open": "Open",
+      "timeout": "Timed out",
+      "breakeven": "Breakeven"
+    },
+    "variant_label": "Strategy",
+    "variant": {
+      "baseline": "Baseline",
+      "llm_filtered": "LLM-filtered"
+    },
+    "col_filter": "LLM filter",
+    "filter": {
+      "kept": "Kept",
+      "rsi_extreme": "RSI extreme",
+      "preentry_chase": "Chased move",
+      "dead_range": "Dead range",
+      "high_atr_z": "Vol spike"
+    }
+  },
+  "direction": {
+    "LONG": "Long",
+    "SHORT": "Short",
+    "NO_TRADE": "No trade"
+  },
+  "status": {
+    "VALID": "Valid",
+    "INVALID": "Invalidated",
+    "EXPIRED": "Expired",
+    "NO_TRADE": "No trade"
+  },
+  "regime": {
+    "ranging": "Ranging",
+    "trending": "Trending",
+    "high_vol_news": "High volatility / news"
+  },
+  "reason": {
+    "liquidity_sweep": "Liquidity sweep",
+    "bullish_fvg": "Bullish fair-value gap",
+    "bearish_fvg": "Bearish fair-value gap",
+    "order_block": "Order block",
+    "bos_up": "Break of structure (up)",
+    "bos_down": "Break of structure (down)",
+    "choch": "Change of character",
+    "htf_trend_aligned": "HTF trend aligned",
+    "asia_session": "Asia session",
+    "london_session": "London session",
+    "newyork_session": "New York session",
+    "overlap_session": "London/NY overlap",
+    "low_confidence": "Confidence below threshold",
+    "rr_too_low": "Risk:reward too low",
+    "no_setup": "No setup at this bar",
+    "high_vol_news": "High-volatility/news window",
+    "htf_misaligned": "Higher-timeframe bias misaligned",
+    "market_not_safe": "Market conditions are not safe enough",
+    "bad_trade_location": "Bad location: chasing a top/bottom",
+    "stop_too_tight": "Stop loss is too tight"
+  },
+  "performance": {
+    "title": "Performance & Calibration",
+    "verdict": "Verdict",
+    "model_present": "Model loaded",
+    "no_model": "No trained model is loaded.",
+    "events": "Training events",
+    "win_base_rate": "Base win rate",
+    "oos_auc": "Out-of-sample AUC",
+    "brier": "Brier score",
+    "ece": "Expected calibration error",
+    "raw": "Raw",
+    "calibrated": "Calibrated",
+    "reliability_title": "Reliability — predicted vs realized win rate",
+    "predicted": "Predicted",
+    "realized": "Realized",
+    "count": "Count",
+    "honesty_title": "Honesty note",
+    "edge_title": "Out-of-sample edge",
+    "disclaimer": {
+      "no_proven_edge": "Confidence is a CALIBRATED probability, but no out-of-sample edge over the baseline has been proven (AUC ≈ 0.5). Signals are for study, not advice.",
+      "no_model": "No trained model is loaded, so no confidence is available."
+    }
+  },
+  "verdict": {
+    "no_edge": "NO EDGE FOUND",
+    "edge": "EDGE",
+    "inconclusive": "INCONCLUSIVE",
+    "no_model": "NO MODEL"
+  },
+  "replay": {
+    "title": "Replay & Backtest",
+    "subtitle": "Historical, causal strategy outcomes (net of costs). Not a forward promise.",
+    "mode_all": "All setups",
+    "mode_taken": "Taken only",
+    "n_trades": "Trades",
+    "win_rate": "Win rate",
+    "avg_rr": "Avg R:R (to TP2)",
+    "expectancy": "Net per trade",
+    "net_total": "Net total",
+    "wins": "Wins",
+    "losses": "Losses",
+    "open": "Open",
+    "equity_title": "Equity curve (cumulative net)",
+    "loading": "Loading…",
+    "empty": "No trades to summarize",
+    "disclaimer": "Equity is in R-multiples from triple-barrier outcomes, GROSS of costs (the cost-aware out-of-sample test is on the Performance page). The model shows NO proven edge; for study, not advice.",
+    "variant_baseline": "Baseline",
+    "variant_filtered": "With LLM filters",
+    "compare_title": "Baseline vs LLM-filtered (round 19)",
+    "col_metric": "Metric",
+    "dropped": "Dropped by filters",
+    "llm_note": "The LLM loss-review modifications (T1–T5) tested in round 19: they cut trade count and loss size but did NOT produce a net out-of-sample edge through the gate. This is a comparison view, not a profit claim. Equity is GROSS of costs."
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No"
+  },
+  "session": {
+    "london": "London",
+    "overlap": "London/NY overlap",
+    "newyork": "New York",
+    "asia": "Asia",
+    "none": "Off-session"
+  }
+}

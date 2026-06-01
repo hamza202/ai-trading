@@ -1,0 +1,48 @@
+# ISOLATED config for the user-supplied deep XAUUSD CSV history (2004->2026).
+# Kept entirely separate from config/ so research on this dataset never touches the live
+# XAUUSD.s store. Pass config_dir="config_hist" to the research loop.
+
+# Only the timeframes the CSV history provides.
+timeframes: ["1m", "5m", "15m"]
+
+time:
+  policy: "fixed"
+  server_tz: "UTC"
+  server_utc_offset_hours: 0     # CSV timestamps are epoch-ms UTC already
+  sessions_utc:
+    asia:    { start: "23:00", end: "07:00" }
+    london:  { start: "07:00", end: "16:00" }
+    newyork: { start: "12:00", end: "21:00" }
+    overlap: { start: "12:00", end: "16:00" }
+
+validation:
+  max_gap_multiple: 1.5
+  weekend_gap_ok: true
+  drop_duplicates: true
+
+labeling:
+  vol:
+    method: "atr"
+    lookback: 14
+  barriers:
+    tp_atr_mult: 1.5
+    sl_atr_mult: 0.5
+    max_hold_bars: 24
+  min_ret: 0.0
+
+# This source is BID-only (no recorded spread): charge a fixed, conservative gold spread.
+costs:
+  commission_per_lot: 0.0
+  slippage_points: 5
+  slippage_atr_frac: 0.0
+  news_spread_mult: 1.0
+  use_recorded_spread: false     # source has no spread; use fixed below
+  fixed_spread_points: 20        # ~$0.20 round gold spread
+
+backtest:
+  intrabar_fill: "sl_first"
+  initial_equity: 10000.0
+  risk_per_trade: 0.01
+
+storage:
+  root: "storage_hist"           # ISOLATED from the live "storage" root

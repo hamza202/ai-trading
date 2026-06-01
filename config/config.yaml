@@ -1,0 +1,58 @@
+# Global configuration. Backtest costs MUST reflect the same broker the live bridge uses.
+
+# Timeframes to pull/store. First validated horizon per doctrine: swing (1h/4h).
+timeframes: ["1m", "5m", "15m", "1h", "4h"]
+
+# --- Time handling -----------------------------------------------------------
+# MT5 copy_rates returns SERVER time, not UTC. We normalize to UTC.
+time:
+  # Policy for server->UTC conversion:
+  #   auto  -> probe current server offset at connect; apply as fixed offset
+  #            (logs a warning that historical DST transitions are not modeled).
+  #   fixed -> use `server_utc_offset_hours` for all bars.
+  #   tz    -> treat server clock as `server_tz` IANA zone (DST handled by zoneinfo).
+  policy: "tz"
+  server_tz: "Etc/GMT-3"        # JustMarkets shows UTC+3 now; many MT brokers track EU/US DST.
+  server_utc_offset_hours: 3    # used only when policy == fixed
+  # Trading sessions defined in UTC (gold is highly session-driven).
+  sessions_utc:
+    asia:    { start: "23:00", end: "07:00" }   # Tokyo
+    london:  { start: "07:00", end: "16:00" }
+    newyork: { start: "12:00", end: "21:00" }
+    overlap: { start: "12:00", end: "16:00" }   # London/NY overlap
+
+# --- Data validation ---------------------------------------------------------
+validation:
+  max_gap_multiple: 1.5         # gap > this * timeframe-step (within session) = anomaly
+  weekend_gap_ok: true          # Fri close -> Sun/Mon open gaps are expected
+  drop_duplicates: true
+
+# --- Triple-barrier labeling defaults ---------------------------------------
+labeling:
+  vol:
+    method: "atr"               # atr | realized
+    lookback: 14                # bars for the volatility estimate
+  barriers:
+    tp_atr_mult: 1.5            # upper barrier = entry +/- tp_atr_mult * vol
+    sl_atr_mult: 0.5            # tight lower barrier (reward:risk 3:1; breakeven win ~25%)
+    max_hold_bars: 24           # vertical (time) barrier -> NEUTRAL if neither touched
+  min_ret: 0.0                  # optional minimum-return filter for non-zero labels
+
+# --- Backtest cost model (realistic, broker-specific) -----------------------
+costs:
+  commission_per_lot: 0.0       # account-ccy, round-turn split per side; symbols.yaml overrides
+  slippage_points: 5
+  slippage_atr_frac: 0.0
+  news_spread_mult: 1.0         # >1 widens recorded spread in news/rollover windows
+  use_recorded_spread: true     # use each bar's real recorded spread for cost; else fixed below
+  fixed_spread_points: 20       # fallback only when use_recorded_spread is false
+
+# --- Backtester behavior -----------------------------------------------------
+backtest:
+  intrabar_fill: "sl_first"     # conservative: within a bar, check SL before TP
+  initial_equity: 10000.0
+  risk_per_trade: 0.01          # fraction of equity risked per trade (lot sizing)
+
+# --- Storage -----------------------------------------------------------------
+storage:
+  root: "storage"               # parquet history root (gitignored)

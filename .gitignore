@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Data & artifacts (reproducible, never commit raw history)
+storage/
+*.parquet
+*.feather
+*.duckdb
+data_cache/
+artifacts/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+backend/data/xau/xauusd-m15-bid.csv
+backend/data/xau/xauusd-m1-bid.csv
+backend/data/xau/xauusd-m5-bid.csv

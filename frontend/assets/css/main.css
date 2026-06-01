@@ -1,0 +1,100 @@
+:root {
+  --bg: #0b0e14;
+  --panel: #131722;
+  --panel-2: #1c2230;
+  --border: #2a2f3a;
+  --text: #d1d4dc;
+  --muted: #787b86;
+  --long: #26a69a;
+  --short: #ef5350;
+  --accent: #f0b90b;
+  --neutral: #5d6673;
+}
+
+* { box-sizing: border-box; }
+html, body, #__nuxt { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  font-size: 14px;
+}
+
+/* Numbers/prices stay LTR even in RTL layouts */
+.ltr-num { direction: ltr; unicode-bidi: embed; font-variant-numeric: tabular-nums; }
+
+.shell { display: flex; flex-direction: column; min-height: 100vh; }
+.topbar {
+  display: flex; align-items: center; gap: 16px;
+  padding: 10px 18px; background: var(--panel); border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; color: var(--accent); }
+.brand small { color: var(--muted); font-weight: 400; margin-inline-start: 8px; }
+.nav { display: flex; gap: 6px; margin-inline-start: auto; align-items: center; }
+.nav a {
+  color: var(--text); text-decoration: none; padding: 6px 12px; border-radius: 6px;
+}
+.nav a.router-link-active { background: var(--panel-2); color: var(--accent); }
+
+.lang button {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 6px; padding: 6px 10px; cursor: pointer;
+}
+.lang button.active { border-color: var(--accent); color: var(--accent); }
+
+.content { display: grid; grid-template-columns: 1fr 360px; gap: 14px; padding: 14px; flex: 1; }
+@media (max-width: 900px) { .content { grid-template-columns: 1fr; } }
+
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+.card h2 { margin: 0 0 10px; font-size: 15px; }
+
+.chart-wrap { height: 520px; }
+
+.badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-weight: 700; }
+.badge.LONG { background: rgba(38,166,154,.15); color: var(--long); }
+.badge.SHORT { background: rgba(239,83,80,.15); color: var(--short); }
+.badge.NO_TRADE { background: rgba(120,123,134,.15); color: var(--muted); }
+
+.conf { font-size: 30px; font-weight: 800; }
+.conf-bar { height: 8px; border-radius: 4px; background: var(--panel-2); overflow: hidden; margin-top: 6px; }
+.conf-bar > div { height: 100%; }
+
+.kv { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.kv:last-child { border-bottom: none; }
+.kv .k { color: var(--muted); }
+.kv .v { font-weight: 600; }
+
+.reasons { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: var(--panel-2); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+
+.disclaimer { margin-top: 10px; padding: 10px; border-radius: 8px; background: rgba(240,185,11,.08);
+  border: 1px solid rgba(240,185,11,.3); color: #e8c969; font-size: 12.5px; }
+
+table.rel { width: 100%; border-collapse: collapse; }
+table.rel th, table.rel td { padding: 6px 8px; text-align: start; border-bottom: 1px solid var(--border); }
+table.rel th { color: var(--muted); font-weight: 600; }
+
+.verdict-no_edge, .verdict-NO_MODEL { color: var(--short); }
+.verdict-edge { color: var(--long); }
+.pill { padding: 3px 8px; border-radius: 6px; background: var(--panel-2); }
+
+/* Segmented toggle (chart trade overlay: all setups / taken only) */
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; vertical-align: middle; }
+.seg-btn {
+  font: inherit; font-size: 12px; cursor: pointer; padding: 3px 10px;
+  background: var(--panel-2); color: var(--muted); border: 0;
+}
+.seg-btn.on { background: var(--accent); color: #131722; font-weight: 600; }
+
+/* Last-trades table */
+table.trades { width: 100%; border-collapse: collapse; font-size: 12px; }
+table.trades th, table.trades td { padding: 5px 8px; border-bottom: 1px solid var(--border); text-align: start; white-space: nowrap; }
+table.trades th { color: var(--muted); font-weight: 600; }
+table.trades tr.faded td { opacity: 0.55; }
+.dir-long { color: var(--long); font-weight: 600; }
+.dir-short { color: var(--short); font-weight: 600; }
+.res { padding: 1px 7px; border-radius: 5px; font-size: 11px; font-weight: 600; }
+.res-win { background: rgba(38,166,154,0.18); color: var(--long); }
+.res-loss { background: rgba(239,83,80,0.18); color: var(--short); }
+.res-open { background: var(--panel-2); color: var(--muted); }
+.res-timeout { background: var(--panel-2); color: var(--neutral); }

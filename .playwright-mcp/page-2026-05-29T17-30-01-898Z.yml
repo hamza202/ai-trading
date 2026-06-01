@@ -1,0 +1,63 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: ذكاء تداول الذهبتقييم جودة الصفقة المعاير للذهب (XAUUSD) — وليس توقّع السعر
+    - navigation [ref=e6]:
+      - link "الرسم البياني" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "الأداء" [ref=e8] [cursor=pointer]:
+        - /url: /performance
+      - generic [ref=e9]:
+        - button "English" [ref=e10] [cursor=pointer]
+        - button "العربية" [ref=e11] [cursor=pointer]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - heading "XAUUSD 1h كل الإعدادات المأخوذة فقط" [level=2] [ref=e14]:
+        - text: XAUUSD
+        - combobox [ref=e15]:
+          - option "1m"
+          - option "5m"
+          - option "15m"
+          - option "1h" [selected]
+          - option "4h"
+        - generic [ref=e16]:
+          - button "كل الإعدادات" [ref=e17] [cursor=pointer]
+          - button "المأخوذة فقط" [ref=e18] [cursor=pointer]
+      - table [ref=e25]:
+        - row "Charting by TradingView" [ref=e26]:
+          - cell
+          - cell "Charting by TradingView" [ref=e27]:
+            - link "Charting by TradingView" [ref=e31] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=localhost/
+              - img [ref=e32]
+          - cell [ref=e36]
+        - row [ref=e40]:
+          - cell
+          - cell [ref=e41]
+          - cell [ref=e45]
+    - generic [ref=e20]:
+      - heading "أحدث إشارة" [level=2] [ref=e21]
+      - generic [ref=e48]:
+        - generic [ref=e49]: لا صفقة
+        - generic [ref=e50]: 0%
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e54]: الإطار الزمني
+          - generic [ref=e55]: 1h
+        - generic [ref=e56]:
+          - generic [ref=e57]: حالة السوق
+          - generic [ref=e58]: اتجاه واضح
+        - generic [ref=e59]:
+          - generic [ref=e60]: الحالة
+          - generic [ref=e61]: لا صفقة
+        - generic [ref=e62]:
+          - generic [ref=e63]: صالحة حتى
+          - generic [ref=e64]: 2026-05-29 19:00Z
+        - generic [ref=e65]:
+          - generic [ref=e66]: صدرت في
+          - generic [ref=e67]: 2026-05-29 16:00Z
+      - generic [ref=e68]:
+        - generic [ref=e69]: الأسباب
+        - generic [ref=e71]: لا يوجد إعداد عند هذه الشمعة
+      - generic [ref=e72]:
+        - generic [ref=e73]: بصمة عدم إعادة الرسم
+        - generic [ref=e74]: 9acba0c7230e24523b18ecf0a8da6e02
